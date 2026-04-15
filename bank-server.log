@@ -1,0 +1,22 @@
+nohup: ignoring input
+✅ Official Bank Server running at: http://127.0.0.1:8083/
+   (Register this IP/Port in your Blockchain DNS for the legitimate site)
+
+🚨 Fake (Hacker) Server running at: http://127.0.0.2:8082/
+   (Use this IP/Port to simulate a DNS spoofing attack)
+[OFFICIAL SERVER] Request received for: /
+[OFFICIAL SERVER] Request received for: /favicon.ico
+[FAKE SERVER] Request received for: /
+[FAKE SERVER] Request received for: /favicon.ico
+[OFFICIAL SERVER] Request received for: /
+[OFFICIAL SERVER] Request received for: /
+[OFFICIAL SERVER] Request received for: /
+[OFFICIAL SERVER] Request received for: /
+[OFFICIAL SERVER] Request received for: /favicon.ico
+[OFFICIAL SERVER] Request received for: /
+[OFFICIAL SERVER] Request received for: /
+[OFFICIAL SERVER] Request received for: /
+[FAKE SERVER] Request received for: /
+[OFFICIAL SERVER] Request received for: /
+[OFFICIAL SERVER] Request received for: /
+[OFFICIAL SERVER] Request received for: /

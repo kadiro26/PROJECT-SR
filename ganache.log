@@ -1,0 +1,423 @@
+This version of µWS is not compatible with your Node.js build:
+
+Error: Cannot find module '../binaries/uws_linux_x64_127.node'
+Require stack:
+- /home/kadi/.gemini/antigravity/scratch/secure-dns-project/node_modules/ganache/node_modules/@trufflesuite/uws-js-unofficial/src/uws.js
+- /home/kadi/.gemini/antigravity/scratch/secure-dns-project/node_modules/ganache/dist/node/cli.js
+Falling back to a NodeJS implementation; performance may be degraded.
+
+
+ganache v7.9.2 (@ganache/cli: 0.10.2, @ganache/core: 0.10.2)
+Starting RPC server
+
+Available Accounts
+==================
+(0) 0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1 (1000 ETH)
+(1) 0xFFcf8FDEE72ac11b5c542428B35EEF5769C409f0 (1000 ETH)
+(2) 0x22d491Bde2303f2f43325b2108D26f1eAbA1e32b (1000 ETH)
+(3) 0xE11BA2b4D45Eaed5996Cd0823791E0C93114882d (1000 ETH)
+(4) 0xd03ea8624C8C5987235048901fB614fDcA89b117 (1000 ETH)
+(5) 0x95cED938F7991cd0dFcb48F0a06a40FA1aF46EBC (1000 ETH)
+(6) 0x3E5e9111Ae8eB78Fe1CC3bb8915d5D461F3Ef9A9 (1000 ETH)
+(7) 0x28a8746e75304c0780E011BEd21C72cD78cd535E (1000 ETH)
+(8) 0xACa94ef8bD5ffEE41947b4585a84BdA5a3d3DA6E (1000 ETH)
+(9) 0x1dF62f291b2E969fB0849d99D9Ce41e2F137006e (1000 ETH)
+
+Private Keys
+==================
+(0) 0x4f3edf983ac636a65a842ce7c78d9aa706d3b113bce9c46f30d7d21715b23b1d
+(1) 0x6cbed15c793ce57650b9877cf6fa156fbef513c4e6134f022a85b1ffdd59b2a1
+(2) 0x6370fd033278c143179d81c5526140625662b8daa446c22ee2d73db3707e620c
+(3) 0x646f1ce2fdad0e6deeeb5c7e8e5543bdde65e86029e2fd9fc169899c440a7913
+(4) 0xadd53f9a7e588d003326d1cbf9e4a43c061aadd9bc938c843a79e7b4fd2ad743
+(5) 0x395df67f0c2d2d9fe1ad08d1bc8b6627011959b79c53d7dd6a3536a33ab8a4fd
+(6) 0xe485d098507f54e7733a205420dfddbe58db035fa577fc294ebd14db90767a52
+(7) 0xa453611d9419d0e56f499079478fd72c37b251a94bfde4d19872c44cf65386e3
+(8) 0x829e924fdf021ba3dbbc4225edfece9aca04b929d6e75613329ca6f1d31c0bb4
+(9) 0xb0057716d5917badaf911b193b12b910811c1497b5bada8d7711f758981c3773
+
+HD Wallet
+==================
+Mnemonic:      myth like bonus scare over problem client lizard pioneer submit female collect
+Base HD Path:  m/44'/60'/0'/0/{account_index}
+
+Default Gas Price
+==================
+2000000000
+
+BlockGas Limit
+==================
+30000000
+
+Call Gas Limit
+==================
+50000000
+
+Chain
+==================
+Hardfork: shanghai
+Id:       1337
+
+RPC Listening on 127.0.0.1:7545
+eth_chainId
+eth_accounts
+hardhat_getAutomine
+web3_clientVersion
+eth_chainId
+eth_getBlockByNumber
+eth_getTransactionCount
+eth_getTransactionCount
+eth_getTransactionCount
+eth_getBlockByNumber
+eth_getTransactionCount
+eth_getBlockByNumber
+eth_chainId
+eth_maxPriorityFeePerGas
+eth_estimateGas
+eth_call
+eth_sendTransaction
+
+  Transaction: 0xc19806ca49d04bb7a45a8dd340024df557be558c1af6aa9006ef993780a42fcd
+  Contract created: 0xe78a0f7e598cc8b0bb87894b0f60dd2a88d6a8ab
+  Gas usage: 858419
+  Block number: 1
+  Block time: Wed Feb 25 2026 16:17:08 GMT+0100 (Central European Standard Time)
+
+eth_getTransactionByHash
+eth_getBlockByNumber
+eth_getTransactionReceipt
+eth_chainId
+eth_call
+eth_getTransactionCount
+eth_chainId
+eth_estimateGas
+eth_chainId
+eth_chainId
+eth_getBlockByNumber
+eth_gasPrice
+eth_maxPriorityFeePerGas
+eth_chainId
+eth_blockNumber
+eth_sendRawTransaction
+eth_chainId
+
+  Transaction: 0x6534ba79896f85460caf7623b37f5f721eba44860ced70202cc84617b2ea8f88
+  Gas usage: 95678
+  Block number: 2
+  Block time: Wed Feb 25 2026 16:17:14 GMT+0100 (Central European Standard Time)
+
+eth_chainId
+eth_getTransactionReceipt
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_getTransactionCount
+eth_chainId
+eth_estimateGas
+eth_chainId
+eth_chainId
+eth_getBlockByNumber
+eth_gasPrice
+eth_maxPriorityFeePerGas
+eth_chainId
+eth_blockNumber
+eth_sendRawTransaction
+eth_chainId
+
+  Transaction: 0x8e70c09d090bdefaa82bb7b344f018b15404a74584379415c7ed928cc3298023
+  Gas usage: 95690
+  Block number: 3
+  Block time: Wed Feb 25 2026 17:05:58 GMT+0100 (Central European Standard Time)
+
+eth_chainId
+eth_getTransactionReceipt
+eth_call
+eth_chainId
+eth_chainId
+eth_getLogs
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_chainId
+eth_getLogs
+eth_chainId
+eth_getLogs
+eth_chainId
+eth_getLogs
+eth_chainId
+eth_getLogs
+eth_call
+eth_chainId
+(node:6298) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 close listeners added to [Server]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+eth_chainId
+eth_getLogs
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_chainId
+eth_getLogs
+eth_chainId
+eth_getLogs
+eth_chainId
+eth_getLogs
+eth_chainId
+eth_getLogs
+eth_chainId
+eth_getLogs
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_getTransactionCount
+eth_chainId
+eth_estimateGas
+eth_chainId
+eth_chainId
+eth_getBlockByNumber
+eth_gasPrice
+eth_maxPriorityFeePerGas
+eth_chainId
+eth_blockNumber
+eth_sendRawTransaction
+eth_chainId
+
+  Transaction: 0x649187dc03162e577e7e64e813f7efd6ab013d8ad82d82e6750d304a2fd7ebee
+  Gas usage: 95762
+  Block number: 4
+  Block time: Wed Feb 25 2026 17:19:33 GMT+0100 (Central European Standard Time)
+
+eth_chainId
+eth_getTransactionReceipt
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_getTransactionCount
+eth_chainId
+eth_estimateGas
+eth_chainId
+eth_chainId
+eth_getBlockByNumber
+eth_gasPrice
+eth_maxPriorityFeePerGas
+eth_chainId
+eth_blockNumber
+eth_sendRawTransaction
+eth_chainId
+
+  Transaction: 0x21bd277be9654e469053c716e4cc69d33dec9999ecc291ae27d7e52410e0a189
+  Gas usage: 95774
+  Block number: 5
+  Block time: Wed Feb 25 2026 17:20:40 GMT+0100 (Central European Standard Time)
+
+eth_chainId
+eth_getTransactionReceipt
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_chainId
+eth_getLogs
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_chainId
+eth_getLogs
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_chainId
+eth_getLogs
+eth_chainId
+eth_getLogs
+eth_chainId
+eth_getLogs
+eth_chainId
+eth_getLogs
+eth_chainId
+eth_getLogs
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_getTransactionCount
+eth_chainId
+eth_estimateGas
+eth_chainId
+eth_chainId
+eth_getBlockByNumber
+eth_gasPrice
+eth_maxPriorityFeePerGas
+eth_chainId
+eth_blockNumber
+eth_sendRawTransaction
+eth_chainId
+
+  Transaction: 0xbc960998d84cccfc368b897f75a4a1c71185e7a60f06af4b3a07857e8cbb584b
+  Gas usage: 95702
+  Block number: 6
+  Block time: Wed Feb 25 2026 17:24:49 GMT+0100 (Central European Standard Time)
+
+eth_chainId
+eth_getTransactionReceipt
+eth_call
+eth_chainId
+eth_chainId
+eth_getLogs
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_chainId
+eth_getLogs
+eth_chainId
+eth_getLogs
+eth_chainId
+eth_getLogs
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_chainId
+eth_getLogs
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_chainId
+eth_getLogs
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_chainId
+eth_getLogs
+eth_chainId
+eth_getLogs
+eth_chainId
+eth_getLogs
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_getTransactionCount
+eth_chainId
+eth_estimateGas
+eth_chainId
+eth_chainId
+eth_getBlockByNumber
+eth_gasPrice
+eth_maxPriorityFeePerGas
+eth_chainId
+eth_blockNumber
+eth_sendRawTransaction
+eth_chainId
+
+  Transaction: 0xd4dc0963316dce4e6b8679a019335d86a856384e0778ef2584467ae5d1c9aeb2
+  Gas usage: 38470
+  Block number: 7
+  Block time: Wed Feb 25 2026 17:33:35 GMT+0100 (Central European Standard Time)
+  Runtime error: out of gas
+
+eth_chainId
+eth_getTransactionReceipt
+eth_getTransactionCount
+eth_chainId
+eth_estimateGas
+eth_chainId
+eth_chainId
+eth_getBlockByNumber
+eth_gasPrice
+eth_maxPriorityFeePerGas
+eth_chainId
+eth_blockNumber
+eth_sendRawTransaction
+eth_chainId
+
+  Transaction: 0x982edc51d99f58faa7c88888a6d7669f700056061fa5f5d51d8c7752238b32b0
+  Gas usage: 41270
+  Block number: 8
+  Block time: Wed Feb 25 2026 17:33:56 GMT+0100 (Central European Standard Time)
+
+eth_chainId
+eth_getTransactionReceipt
+eth_chainId
+eth_getLogs
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_call
+eth_chainId
+eth_getTransactionCount
+eth_chainId
+eth_estimateGas
+eth_getTransactionCount
+eth_chainId
+eth_estimateGas
+eth_call
+eth_chainId
+
+Received shutdown signal: SIGTERM
+Shutting down…
+
+Received shutdown signal: SIGTERM
+Server has been shut down
